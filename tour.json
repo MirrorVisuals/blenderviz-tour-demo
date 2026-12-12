@@ -1,0 +1,404 @@
+{
+ "title": "BlenderViz Demo Apartment",
+ "accent": "#218cff",
+ "autorotate": false,
+ "vr": true,
+ "logo": null,
+ "nodes": [
+  {
+   "id": "living-room",
+   "panorama": "panos/living-room.jpg",
+   "thumbnail": "thumbs/living-room.jpg",
+   "name": "Living Room",
+   "caption": "Open-plan living and dining",
+   "description": "<p>Demo apartment for the BlenderViz 360 Tour. Click the circles to walk between rooms.</p>",
+   "links": [
+    {
+     "nodeId": "dining",
+     "position": {
+      "yaw": 0.29146,
+      "pitch": -0.63236
+     }
+    },
+    {
+     "nodeId": "kitchen",
+     "position": {
+      "yaw": 1.07013,
+      "pitch": -0.24803
+     }
+    },
+    {
+     "nodeId": "bedroom",
+     "position": {
+      "yaw": 1.82447,
+      "pitch": -0.15821
+     }
+    }
+   ],
+   "markers": [
+    {
+     "id": "info-0",
+     "html": "<div class=\"tm-info\">i</div>",
+     "anchor": "center center",
+     "position": {
+      "yaw": -1.22426,
+      "pitch": -0.32742
+     },
+     "tooltip": "Sofa",
+     "content": "<h2>Sofa</h2><p>Three-seater, wool blend.</p>",
+     "data": {
+      "kind": "info"
+     }
+    },
+    {
+     "id": "info-2",
+     "html": "<div class=\"tm-info\">i</div>",
+     "anchor": "center center",
+     "position": {
+      "yaw": 1.75391,
+      "pitch": -0.11781
+     },
+     "tooltip": "Bed",
+     "content": "<h2>Bed</h2><p>King size, upholstered headboard.</p>",
+     "data": {
+      "kind": "info"
+     }
+    },
+    {
+     "id": "hl-0",
+     "polygon": [
+      [
+       [
+        -2.39265,
+        -0.35104
+       ],
+       [
+        -0.59607,
+        -0.29324
+       ],
+       [
+        -0.59607,
+        0.22004
+       ],
+       [
+        -2.39265,
+        0.26489
+       ]
+      ]
+     ],
+     "tooltip": "Feature Wall",
+     "content": "<h2>Feature Wall</h2><p>Sage green, matt finish.</p>",
+     "svgStyle": {
+      "fill": "var(--tm-accent-a)",
+      "stroke": "var(--tm-accent)",
+      "strokeWidth": "2px"
+     },
+     "data": {
+      "kind": "highlight"
+     }
+    }
+   ],
+   "data": {
+    "startYaw": 1.0472,
+    "startPitch": 0.0
+   },
+   "map": {
+    "x": 456.1,
+    "y": 656.6,
+    "color": "#218cff",
+    "tooltip": "Living Room"
+   }
+  },
+  {
+   "id": "dining",
+   "panorama": "panos/dining.jpg",
+   "thumbnail": "thumbs/dining.jpg",
+   "name": "Dining",
+   "caption": "Dining table by the north window",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "living-room",
+     "position": {
+      "yaw": -2.85014,
+      "pitch": -0.62861
+     }
+    },
+    {
+     "nodeId": "kitchen",
+     "position": {
+      "yaw": 1.3816,
+      "pitch": -0.30945
+     }
+    }
+   ],
+   "markers": [
+    {
+     "id": "info-0",
+     "html": "<div class=\"tm-info\">i</div>",
+     "anchor": "center center",
+     "position": {
+      "yaw": -2.08319,
+      "pitch": -0.23181
+     },
+     "tooltip": "Sofa",
+     "content": "<h2>Sofa</h2><p>Three-seater, wool blend.</p>",
+     "data": {
+      "kind": "info"
+     }
+    },
+    {
+     "id": "info-1",
+     "html": "<div class=\"tm-info\">i</div>",
+     "anchor": "center center",
+     "position": {
+      "yaw": 1.60339,
+      "pitch": -0.10821
+     },
+     "tooltip": "Kitchen Island",
+     "content": "<h2>Kitchen Island</h2><p>Stone top, walnut base, seats three.</p>",
+     "data": {
+      "kind": "info"
+     }
+    },
+    {
+     "id": "hl-0",
+     "polygon": [
+      [
+       [
+        -2.55703,
+        -0.23511
+       ],
+       [
+        -1.07055,
+        -0.36393
+       ],
+       [
+        -1.07055,
+        0.27499
+       ],
+       [
+        -2.55703,
+        0.17561
+       ]
+      ]
+     ],
+     "tooltip": "Feature Wall",
+     "content": "<h2>Feature Wall</h2><p>Sage green, matt finish.</p>",
+     "svgStyle": {
+      "fill": "var(--tm-accent-a)",
+      "stroke": "var(--tm-accent)",
+      "strokeWidth": "2px"
+     },
+     "data": {
+      "kind": "highlight"
+     }
+    }
+   ],
+   "data": {
+    "startYaw": 3.14159,
+    "startPitch": -0.0
+   },
+   "map": {
+    "x": 542.1,
+    "y": 370.1,
+    "color": "#218cff",
+    "tooltip": "Dining"
+   }
+  },
+  {
+   "id": "kitchen",
+   "panorama": "panos/kitchen.jpg",
+   "thumbnail": "thumbs/kitchen.jpg",
+   "name": "Kitchen",
+   "caption": "Kitchen with island",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "living-room",
+     "position": {
+      "yaw": -2.07146,
+      "pitch": -0.24617
+     }
+    },
+    {
+     "nodeId": "dining",
+     "position": {
+      "yaw": -1.76,
+      "pitch": -0.30945
+     }
+    }
+   ],
+   "markers": [
+    {
+     "id": "info-0",
+     "html": "<div class=\"tm-info\">i</div>",
+     "anchor": "center center",
+     "position": {
+      "yaw": -1.87769,
+      "pitch": -0.08705
+     },
+     "tooltip": "Sofa",
+     "content": "<h2>Sofa</h2><p>Three-seater, wool blend.</p>",
+     "data": {
+      "kind": "info"
+     }
+    },
+    {
+     "id": "info-1",
+     "html": "<div class=\"tm-info\">i</div>",
+     "anchor": "center center",
+     "position": {
+      "yaw": -3.04664,
+      "pitch": -0.44267
+     },
+     "tooltip": "Kitchen Island",
+     "content": "<h2>Kitchen Island</h2><p>Stone top, walnut base, seats three.</p>",
+     "data": {
+      "kind": "info"
+     }
+    },
+    {
+     "id": "hl-0",
+     "polygon": [
+      [
+       [
+        -2.19286,
+        -0.13956
+       ],
+       [
+        -1.46872,
+        -0.17029
+       ],
+       [
+        -1.46872,
+        0.12669
+       ],
+       [
+        -2.19286,
+        0.10368
+       ]
+      ]
+     ],
+     "tooltip": "Feature Wall",
+     "content": "<h2>Feature Wall</h2><p>Sage green, matt finish.</p>",
+     "svgStyle": {
+      "fill": "var(--tm-accent-a)",
+      "stroke": "var(--tm-accent)",
+      "strokeWidth": "2px"
+     },
+     "data": {
+      "kind": "highlight"
+     }
+    }
+   ],
+   "data": {
+    "startYaw": -2.0944,
+    "startPitch": 0.0
+   },
+   "map": {
+    "x": 1215.6,
+    "y": 241.1,
+    "color": "#218cff",
+    "tooltip": "Kitchen"
+   }
+  },
+  {
+   "id": "bedroom",
+   "panorama": "panos/bedroom.jpg",
+   "thumbnail": "thumbs/bedroom.jpg",
+   "name": "Bedroom",
+   "caption": "Main bedroom",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "living-room",
+     "position": {
+      "yaw": -1.31712,
+      "pitch": -0.26568
+     }
+    }
+   ],
+   "markers": [
+    {
+     "id": "info-0",
+     "html": "<div class=\"tm-info\">i</div>",
+     "anchor": "center center",
+     "position": {
+      "yaw": -1.29341,
+      "pitch": -0.08661
+     },
+     "tooltip": "Sofa",
+     "content": "<h2>Sofa</h2><p>Three-seater, wool blend.</p>",
+     "data": {
+      "kind": "info"
+     }
+    },
+    {
+     "id": "info-2",
+     "html": "<div class=\"tm-info\">i</div>",
+     "anchor": "center center",
+     "position": {
+      "yaw": 0.0,
+      "pitch": -1.01914
+     },
+     "tooltip": "Bed",
+     "content": "<h2>Bed</h2><p>King size, upholstered headboard.</p>",
+     "data": {
+      "kind": "info"
+     }
+    },
+    {
+     "id": "hl-0",
+     "polygon": [
+      [
+       [
+        -1.73369,
+        -0.16685
+       ],
+       [
+        -0.99812,
+        -0.14247
+       ],
+       [
+        -0.99812,
+        0.10585
+       ],
+       [
+        -1.73369,
+        0.12411
+       ]
+      ]
+     ],
+     "tooltip": "Feature Wall",
+     "content": "<h2>Feature Wall</h2><p>Sage green, matt finish.</p>",
+     "svgStyle": {
+      "fill": "var(--tm-accent-a)",
+      "stroke": "var(--tm-accent)",
+      "strokeWidth": "2px"
+     },
+     "data": {
+      "kind": "highlight"
+     }
+    }
+   ],
+   "data": {
+    "startYaw": 0.5236,
+    "startPitch": 0.0
+   },
+   "map": {
+    "x": 1229.9,
+    "y": 857.3,
+    "color": "#218cff",
+    "tooltip": "Bedroom"
+   }
+  }
+ ],
+ "map": {
+  "imageUrl": "floorplan.png",
+  "size": {
+   "width": 1600,
+   "height": 1170
+  }
+ }
+}
